@@ -1,0 +1,11 @@
+{
+  "_synthetic": true,
+  "_note": "SYNTHETIC TEST DATA. Shaped like a retail trading platform response for unit tests only. Not captured from Olymptrade and not real market data.",
+  "balance": {
+    "currency": "USD",
+    "total": 10000.0,
+    "available": 9750.0,
+    "equity": 9992.5,
+    "ts": "2026-12-23T12:00:01Z"
+  }
+}

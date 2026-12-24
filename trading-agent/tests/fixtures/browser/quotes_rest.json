@@ -1,0 +1,24 @@
+{
+  "_synthetic": true,
+  "_note": "SYNTHETIC TEST DATA. Shaped like a retail trading platform response for unit tests only. Not captured from Olymptrade and not real market data.",
+  "quotes": [
+    {
+      "symbol": "EUR/USD",
+      "bid": 1.08642,
+      "ask": 1.08658,
+      "ts": "2026-12-23T12:00:00Z"
+    },
+    {
+      "symbol": "GBP/USD",
+      "bid": 1.2711,
+      "ask": 1.27132,
+      "ts": "2026-12-23T12:00:00Z"
+    },
+    {
+      "symbol": "BTC/USD",
+      "bid": 95420.5,
+      "ask": 95480.0,
+      "ts": "2026-12-23T12:00:00Z"
+    }
+  ]
+}

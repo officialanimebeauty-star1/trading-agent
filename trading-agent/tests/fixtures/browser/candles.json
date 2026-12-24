@@ -1,0 +1,40 @@
+{
+  "_synthetic": true,
+  "_note": "SYNTHETIC TEST DATA. Shaped like a retail trading platform response for unit tests only. Not captured from Olymptrade and not real market data.",
+  "symbol": "EUR/USD",
+  "timeframe": "1m",
+  "candles": [
+    {
+      "ts": "2026-12-23T11:57:00Z",
+      "open": 1.0863,
+      "high": 1.0866,
+      "low": 1.0862,
+      "close": 1.0865,
+      "volume": 120.5
+    },
+    {
+      "ts": "2026-12-23T11:58:00Z",
+      "open": 1.0865,
+      "high": 1.0869,
+      "low": 1.0864,
+      "close": 1.0868,
+      "volume": 98.0
+    },
+    {
+      "ts": "2026-12-23T11:59:00Z",
+      "open": 1.0868,
+      "high": 1.087,
+      "low": 1.0861,
+      "close": 1.0864,
+      "volume": 145.25
+    },
+    {
+      "ts": "2026-12-23T12:00:00Z",
+      "open": 1.0864,
+      "high": 1.0867,
+      "low": 1.0862,
+      "close": 1.0866,
+      "volume": 110.75
+    }
+  ]
+}

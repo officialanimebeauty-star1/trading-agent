@@ -1,0 +1,214 @@
+{
+  "description": "Golden Phase 2 structure detections on phase2_candles_1h.json.",
+  "snapshots": [
+    {
+      "as_of_index": 150,
+      "swing_high_count": 16,
+      "swing_low_count": 16,
+      "recent_swings": [
+        {
+          "index": 123,
+          "price": 2806.27,
+          "kind": "low",
+          "confirmed_index": 125
+        },
+        {
+          "index": 126,
+          "price": 2824.86,
+          "kind": "high",
+          "confirmed_index": 128
+        },
+        {
+          "index": 130,
+          "price": 2805.81,
+          "kind": "low",
+          "confirmed_index": 132
+        },
+        {
+          "index": 131,
+          "price": 2826.69,
+          "kind": "high",
+          "confirmed_index": 133
+        },
+        {
+          "index": 139,
+          "price": 2734.6,
+          "kind": "low",
+          "confirmed_index": 141
+        },
+        {
+          "index": 146,
+          "price": 2673.17,
+          "kind": "low",
+          "confirmed_index": 148
+        }
+      ],
+      "trend": "ranging",
+      "higher_highs": true,
+      "higher_lows": false,
+      "regime": "high_volatility",
+      "atr_percentile": 95.5,
+      "levels": [
+        {
+          "price": 2821.4225,
+          "touches": 8,
+          "kind": "resistance"
+        },
+        {
+          "price": 2799.5625,
+          "touches": 8,
+          "kind": "resistance"
+        },
+        {
+          "price": 2731.355,
+          "touches": 4,
+          "kind": "resistance"
+        },
+        {
+          "price": 2706.233333,
+          "touches": 3,
+          "kind": "resistance"
+        },
+        {
+          "price": 2683.53,
+          "touches": 1,
+          "kind": "support"
+        }
+      ],
+      "zones": [
+        {
+          "kind": "demand",
+          "low": 2564.0,
+          "high": 2571.91,
+          "created_index": 16,
+          "confirmed_index": 19
+        },
+        {
+          "kind": "demand",
+          "low": 2666.47,
+          "high": 2684.82,
+          "created_index": 46,
+          "confirmed_index": 48
+        }
+      ],
+      "pattern_count": 107,
+      "pattern_names": [
+        "bearish_engulfing",
+        "bullish_engulfing",
+        "doji",
+        "hammer",
+        "inside_bar",
+        "pin_bar",
+        "shooting_star"
+      ]
+    },
+    {
+      "as_of_index": 259,
+      "swing_high_count": 27,
+      "swing_low_count": 29,
+      "recent_swings": [
+        {
+          "index": 225,
+          "price": 2678.94,
+          "kind": "low",
+          "confirmed_index": 227
+        },
+        {
+          "index": 231,
+          "price": 2689.39,
+          "kind": "low",
+          "confirmed_index": 233
+        },
+        {
+          "index": 235,
+          "price": 2707.34,
+          "kind": "low",
+          "confirmed_index": 237
+        },
+        {
+          "index": 244,
+          "price": 2754.39,
+          "kind": "high",
+          "confirmed_index": 246
+        },
+        {
+          "index": 249,
+          "price": 2739.57,
+          "kind": "low",
+          "confirmed_index": 251
+        },
+        {
+          "index": 253,
+          "price": 2750.51,
+          "kind": "low",
+          "confirmed_index": 255
+        }
+      ],
+      "trend": "up",
+      "higher_highs": true,
+      "higher_lows": true,
+      "regime": "trending_up",
+      "atr_percentile": 20.5,
+      "levels": [
+        {
+          "price": 2821.4225,
+          "touches": 8,
+          "kind": "resistance"
+        },
+        {
+          "price": 2799.5625,
+          "touches": 8,
+          "kind": "resistance"
+        },
+        {
+          "price": 2752.45,
+          "touches": 2,
+          "kind": "support"
+        },
+        {
+          "price": 2732.998,
+          "touches": 5,
+          "kind": "support"
+        },
+        {
+          "price": 2708.93,
+          "touches": 4,
+          "kind": "support"
+        }
+      ],
+      "zones": [
+        {
+          "kind": "demand",
+          "low": 2564.0,
+          "high": 2571.91,
+          "created_index": 16,
+          "confirmed_index": 19
+        },
+        {
+          "kind": "demand",
+          "low": 2666.47,
+          "high": 2684.82,
+          "created_index": 46,
+          "confirmed_index": 48
+        },
+        {
+          "kind": "supply",
+          "low": 2612.57,
+          "high": 2620.16,
+          "created_index": 174,
+          "confirmed_index": 176
+        }
+      ],
+      "pattern_count": 192,
+      "pattern_names": [
+        "bearish_engulfing",
+        "bullish_engulfing",
+        "doji",
+        "hammer",
+        "inside_bar",
+        "pin_bar",
+        "shooting_star"
+      ]
+    }
+  ]
+}

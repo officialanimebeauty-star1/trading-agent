@@ -1,0 +1,28 @@
+{
+  "_synthetic": true,
+  "_note": "SYNTHETIC TEST DATA. Shaped like a retail trading platform response for unit tests only. Not captured from Olymptrade and not real market data.",
+  "positions": [
+    {
+      "id": "demo-pos-0001",
+      "symbol": "EUR/USD",
+      "direction": "up",
+      "size": 25.0,
+      "entry_price": 1.0865,
+      "opened_at": "2026-12-23T11:59:00Z",
+      "expiry_at": "2026-12-23T12:04:00Z",
+      "pnl": 1.25
+    },
+    {
+      "id": "demo-pos-0002",
+      "symbol": "BTC/USD",
+      "direction": "down",
+      "size": 10.0,
+      "entry_price": 95460.0,
+      "opened_at": "2026-12-23T11:55:00Z",
+      "expiry_at": "2026-12-23T12:00:30Z",
+      "pnl": -0.6,
+      "stop_loss": 96000.0,
+      "take_profit": 94000.0
+    }
+  ]
+}
