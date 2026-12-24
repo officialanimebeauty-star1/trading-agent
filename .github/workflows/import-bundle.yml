@@ -1,0 +1,36 @@
+name: Import project from bundle
+
+on:
+  workflow_dispatch:
+    inputs:
+      bundle_url:
+        description: "Download URL of the project zip"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download and unpack
+        env:
+          BUNDLE_URL: ${{ inputs.bundle_url }}
+        run: |
+          curl -L --fail --retry 3 -o bundle.zip "$BUNDLE_URL"
+          unzip -q -o bundle.zip
+          rm bundle.zip
+          ls -la
+
+      - name: Commit files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Import project from bundle" || echo "nothing to commit"
+          git push
